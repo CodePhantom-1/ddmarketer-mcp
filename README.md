@@ -6,7 +6,8 @@ Your agent can already build almost anything. The hard part is knowing what is w
 This is a remote [Model Context Protocol](https://modelcontextprotocol.io) server that answers
 that from real data instead of guesswork: recurring complaints collected across eight independent
 public sources, classified by a two-pass LLM pipeline, scored 0–100 for commercial intent, and
-passed through an editorial gate before publication.
+passed through an automated quality gate (score thresholds plus an LLM check, no human review)
+before publication. Each gap shows how many reports back it; most rest on a single public post.
 
 **No install. No API key required. Free tier is genuinely free.**
 
@@ -87,7 +88,7 @@ claude mcp add --transport http ddmarketer https://www.ddmarketer.com/api/mcp
 
 Once connected, ask your agent:
 
-- *"What SaaS gaps are trending this week?"*
+- *"What are the strongest validated SaaS gaps this week?"*
 - *"Is there real demand for a tool that reconciles Shopify payouts with accounting?"*
 - *"Find validated complaints about developer onboarding."*
 
@@ -138,8 +139,8 @@ Create one in [Settings](https://www.ddmarketer.com/settings).
 
 Sources are public and attributable: Reddit, Hacker News, GitHub, Stack Exchange, Trustpilot, app
 store reviews, public product forums, and X. No private data, no surveys. Every opportunity carries
-a category, niche, commercial-intent score, confidence score, trend velocity, and a
-willingness-to-pay signal. Only opportunities scoring 70+ for commercial intent are published.
+a category, niche, commercial-intent score, confidence score, and a willingness-to-pay
+signal. Only opportunities scoring 60+ for both commercial intent and confidence are published.
 
 Full pipeline: [ddmarketer.com/methodology](https://www.ddmarketer.com/methodology)
 
