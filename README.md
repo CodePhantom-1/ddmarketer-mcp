@@ -17,6 +17,8 @@ https://www.ddmarketer.com/api/mcp
 
 ## Listed on
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-codephantom-1-ddmarketer-mcp-10f35e50/badge.svg)](https://www.tensorblock.co/mcp/servers/github-codephantom-1-ddmarketer-mcp-10f35e50)
+
 - **[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ddmarketer)** — `io.github.CodePhantom-1/ddmarketer-mcp`
 - **[Glama](https://glama.ai/mcp/connectors/io.github.CodePhantom-1/ddmarketer-mcp)** — Healthy, tool definition quality 4.3/5.0
 
